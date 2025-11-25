@@ -1,0 +1,24 @@
+[project]
+name = "law"
+version = "0.1.0"
+description = "PDF extractor for law deposition transcripts using PyMuPDF"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.121.2",
+    "langchain>=1.0.7",
+    "langchain-google-genai>=3.1.0",
+    "langchain-openai>=1.0.3",
+    "langgraph>=1.0.3",
+    "langsmith>=0.4.43",
+    "pydantic>=2.12.4",
+    "pymupdf>=1.26.6",
+    "python-dotenv>=1.2.1",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.38.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]

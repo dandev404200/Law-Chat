@@ -1,0 +1,275 @@
+{
+  "summaries": [
+    {
+      "page_line": "4:7-5:6",
+      "summary": "Officer Ron Bonadurer confirms his name and states he has been deposed twice before, both in a private capacity. He acknowledges understanding that he is testifying under oath and agrees to ask for clarification if any question is unclear.",
+      "subject": "Background & Testimony Understanding",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "5:17-6:4",
+      "summary": "Officer Bonadurer confirms there is nothing that would interfere with his ability to provide truthful testimony, including medication affecting his memory. He agrees to notify if he needs a break, provided there is no pending question.",
+      "subject": "Testimony Conditions & Breaks",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "6:5-7:6",
+      "summary": "Officer Bonadurer has testified at trial multiple times, primarily in criminal cases as a police officer. He expresses confusion about questions related to surveillance, prompting rephrasing by the attorney.",
+      "subject": "Trial Testimony Experience",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "7:7-8:6",
+      "summary": "Officer Bonadurer works in the Organized Crime Division's tech lab. His trial testimonies sometimes relate to his work there, but also include basic patrol duties. He confirms using the term 'surveillance' in his police capacity.",
+      "subject": "Employment & Duties",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "8:7-9:24",
+      "summary": "Officer Bonadurer discusses his understanding of 'surveillance' as observation, including electronic surveillance by the Chicago Police Department. He cannot recall specific cases involving electronic surveillance or details about them.",
+      "subject": "Surveillance Understanding & Testimony",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "10:2-11:24",
+      "summary": "Officer Bonadurer was disciplined with a one-day suspension but cannot recall specifics, including whether it involved honesty. He describes his current duties as maintaining equipment for drug-related operations.",
+      "subject": "Disciplinary History & Current Duties",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "12:11-13:24",
+      "summary": "Officer Bonadurer discusses the Chicago Police Department's ownership of cell site simulators, stating they currently own one. He is unsure about past ownership of more than one and describes the vehicle where it is kept.",
+      "subject": "Equipment Ownership & Storage",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "14:2-15:24",
+      "summary": "Officer Bonadurer explains his understanding that the cell site simulator was sent to Harris for upgrades. He learned this from his supervisor, Jack Costa, after returning from vacation in January 2015.",
+      "subject": "Equipment Maintenance & Upgrades",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "16:1-17:24",
+      "summary": "Officer Bonadurer confirms the cell site simulator was removed from the vehicle for upgrades, based on information from his supervisor. He lacks firsthand knowledge of the removal details.",
+      "subject": "Equipment Removal & Supervisor Communication",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "18:1-19:24",
+      "summary": "Officer Bonadurer discusses the timeline of the cell site simulator's removal and his vacation period. He confirms the equipment was sent to Harris for upgrades, as told by his supervisor.",
+      "subject": "Timeline of Equipment Removal",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "20:2-21:24",
+      "summary": "Officer Bonadurer identifies a declaration he signed, which he did not draft himself. He relayed information to Sergeant Fidducca, who presented him with a draft to sign.",
+      "subject": "Declaration Identification & Drafting",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "22:3-23:24",
+      "summary": "Officer Bonadurer discusses the cell site simulator system, including hardware and software components. He is unable to disclose specific details due to a non-disclosure agreement with the FBI.",
+      "subject": "System Components & Non-Disclosure Agreement",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "24:1-25:24",
+      "summary": "Officer Bonadurer cannot comment on the hardware components of the cell site simulator system due to his absence during its dispatch to Harris. He describes the system as having multiple pieces resembling stereo equipment.",
+      "subject": "Hardware Components Description",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "26:1-27:24",
+      "summary": "Officer Bonadurer is unable to identify specific hardware components of the cell site simulator system, citing a non-disclosure agreement. He describes the system as comprising multiple electronic pieces.",
+      "subject": "Component Identification & Non-Disclosure",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "28:1-29:24",
+      "summary": "Officer Bonadurer reiterates his inability to provide specific details about the cell site simulator components due to the non-disclosure agreement. He confirms the system includes multiple hardware components.",
+      "subject": "Component Details & Non-Disclosure",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "30:1-31:24",
+      "summary": "Officer Bonadurer clarifies he cannot provide additional information about the cell site simulator components due to both lack of knowledge and the non-disclosure agreement. He confirms the system has more than two components.",
+      "subject": "Component Knowledge & Non-Disclosure",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "32:1-33:24",
+      "summary": "Officer Bonadurer confirms the cell site simulator system comprises at least three components but cannot specify the exact number. He lacks knowledge of the largest component's description or function.",
+      "subject": "Component Count & Description",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "34:1-35:24",
+      "summary": "Officer Bonadurer acknowledges the components of the cell site simulator system vary in size but cannot provide specific descriptions or functions. He confirms the system requires all components to function.",
+      "subject": "Component Size & Functionality",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "36:1-37:24",
+      "summary": "Officer Bonadurer states he cannot recall specific technical details about the cell site simulator system that might violate the non-disclosure agreement. He suggests Harris might have documentation to refresh his memory.",
+      "subject": "Technical Details & Documentation",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "38:1-39:24",
+      "summary": "Officer Bonadurer does not recall seeing documents describing how the cell site simulator components work together. He confirms no knowledge of additional components outside the black SUV.",
+      "subject": "Documentation & Component Location",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "40:1-41:24",
+      "summary": "Officer Bonadurer confirms CPD did not possess any working cell site simulators in January 2015. He does not recall if there were non-working components in possession.",
+      "subject": "Equipment Status in January 2015",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "42:1-43:24",
+      "summary": "Officer Bonadurer reiterates CPD did not have any working cell site simulators in January 2015. He confirms the equipment was with Harris for upgrades.",
+      "subject": "Equipment Status Confirmation",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "44:1-45:24",
+      "summary": "Officer Bonadurer lacks knowledge of any CPD documentation for acquiring or disposing of cell site simulator components. He does not recall when CPD first acquired such equipment.",
+      "subject": "Documentation & Acquisition Knowledge",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "46:1-47:24",
+      "summary": "Officer Bonadurer does not recall details about training related to cell site simulators. He confirms the black SUV containing the simulator is unmarked.",
+      "subject": "Training & Vehicle Description",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "48:1-49:24",
+      "summary": "Officer Bonadurer discusses the software associated with the cell site simulator, stating it operates the system. He cannot recall specific software names or functional descriptions.",
+      "subject": "Software Components & Functionality",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "50:1-51:24",
+      "summary": "Officer Bonadurer cannot discuss the capabilities of the cell site simulator system due to the non-disclosure agreement. He understands the agreement restricts discussing the equipment's functionality.",
+      "subject": "System Capabilities & Non-Disclosure",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "52:1-53:24",
+      "summary": "Officer Bonadurer declines to discuss the operations or cases involving the cell site simulator, citing confidentiality and lack of knowledge. He does not recall specific instances of its use.",
+      "subject": "Operational Use & Confidentiality",
+      "is_significant_objection": true
+    },
+    {
+      "page_line": "54:1-55:24",
+      "summary": "Officer Bonadurer confirms cell site simulators have been used to locate violent criminals but lacks knowledge of specific instances or frequency. He understands CPD was unable to use the simulator while it was at Harris.",
+      "subject": "Use in Criminal Cases & Equipment Downtime",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "56:1-57:24",
+      "summary": "Officer Bonadurer does not know who would be most knowledgeable about CPD's ownership of cell site simulators. He confirms limited access to the simulator within the tech lab.",
+      "subject": "Knowledge & Access Limitations",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "58:1-59:24",
+      "summary": "Officer Bonadurer estimates approximately 10 people in the tech lab had access to the cell site simulator in January 2015. He confirms no records are kept of the SUV's access or movement.",
+      "subject": "Access & Record Keeping",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "60:1-61:24",
+      "summary": "Officer Bonadurer is unaware of any procedures or records for deploying a cell site simulator. He confirms no general orders or directives govern the process.",
+      "subject": "Deployment Procedures & Records",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "62:1-63:24",
+      "summary": "Officer Bonadurer does not recall any specific duties related to the cell site simulator in January 2015. He confirms no involvement in setting up or maintaining the system.",
+      "subject": "Duties & Involvement",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "64:1-65:24",
+      "summary": "Officer Bonadurer does not recall any data storage components within the cell site simulator. He confirms the system was referred to as a StingRay in late 2014.",
+      "subject": "Data Storage & System Naming",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "66:1-67:24",
+      "summary": "Officer Bonadurer explains the necessity of all hardware components working together for the cell site simulator to function, particularly the power unit. He lacks knowledge of other critical components.",
+      "subject": "System Functionality & Power Unit",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "68:1-69:24",
+      "summary": "Officer Bonadurer confirms his understanding of the cell site simulator's maintenance by Harris Corporation. He lacks firsthand knowledge of the system's status during January 2015.",
+      "subject": "Maintenance & System Status",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "70:1-71:24",
+      "summary": "Officer Bonadurer is unaware of any CPD possession of cell site simulators during the Harris maintenance period. He lacks knowledge of any related police activity at a Martin Luther King Day protest.",
+      "subject": "Possession & Protest Activity",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "72:1-73:24",
+      "summary": "Officer Bonadurer is unaware of any CPD policies or procedures regarding cell site simulators. He confirms no knowledge of legal limitations on their use.",
+      "subject": "Policies & Legal Limitations",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "74:1-75:24",
+      "summary": "Officer Bonadurer does not recall any training or discussions about the capabilities of cell site simulators. He confirms reviewing only the declaration before signing it.",
+      "subject": "Training & Declaration Review",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "76:1-77:24",
+      "summary": "Officer Bonadurer discusses his conversations with Sergeant Fidducca about his declaration, focusing on his duties and responsibilities. He confirms no attorney directed these discussions.",
+      "subject": "Declaration Discussions & Attorney Involvement",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "78:1-79:24",
+      "summary": "Officer Bonadurer reiterates his understanding of the cell site simulator's status during January 2015, based on information from Sergeant Costa. He confirms no need to verify this with Sergeant Fidducca.",
+      "subject": "Supervisor Communication & Verification",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "80:1-81:24",
+      "summary": "Officer Bonadurer prepared for the deposition by reviewing his declaration and meeting with attorneys. He confirms no record is kept of key access to the SUV containing the cell site simulator.",
+      "subject": "Deposition Preparation & Key Access",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "82:1-83:24",
+      "summary": "Officer Bonadurer confirms no devices in the tech lab, aside from cell site simulators, could acquire subscriber IDs or intercept communications. He distinguishes between devices and court-ordered pen registers.",
+      "subject": "Device Capabilities & Legal Distinctions",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "84:1-85:24",
+      "summary": "Officer Bonadurer is unfamiliar with various surveillance devices, including Trigger Fish and IMS eye catcher. He confirms no knowledge of CPD possessing these devices in January 2015.",
+      "subject": "Device Familiarity & Possession",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "86:1-87:24",
+      "summary": "Officer Bonadurer is unfamiliar with devices like King Fish and Amber Jack, confirming no knowledge of CPD possessing them. He has not heard of a Wolf Pack or Gossamer device.",
+      "subject": "Device Knowledge & CPD Inventory",
+      "is_significant_objection": false
+    },
+    {
+      "page_line": "88:1-89:24",
+      "summary": "Officer Bonadurer does not recall the cell site simulator being in any vehicle other than the black SUV. He confirms no recollection of training details related to the simulator.",
+      "subject": "Vehicle Use & Training Recall",
+      "is_significant_objection": false
+    }
+  ],
+  "total_rows": 45
+}
